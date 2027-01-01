@@ -1,0 +1,28 @@
+{
+  "rhRpc": "https://rpc.mainnet.chain.robinhood.com",
+  "chainId": 4663,
+  "confirmTag": "finalized",
+  "nostraApi": "http://127.0.0.1:4210/api",
+  "depth": 60,
+  "feeCoins": 20,
+  "minCoins": 50,
+  "maxCoins": 500000,
+  "pollMs": 30000,
+  "deploymentFile": "deployment.json",
+  "note": "One signer service: its own key file(s), its own Nostra node, a private port the coordinator asks on.",
+  "coordinatorUrl": "https://explorer.nostra.sh/bridge-api",
+  "keys": [
+    { "index": 0, "file": "$CREDENTIALS_DIRECTORY/signer-0.secret.json" }
+  ],
+  "host": "127.0.0.1",
+  "port": 4791,
+  "stateDir": "state",
+  "reserve": {
+    "pqSigners": "pq-signers.json",
+    "check": {
+      "codeHash": "0x706fb1dd00bfcd1d688216ecb4c3162953adad1819ac5fbe8ba084ecd768e8ab",
+      "minSources": 1
+    }
+  },
+  "nostraPayAlso": ["https://explorer.nostra.sh/api"]
+}

@@ -1,0 +1,26 @@
+# An example systemd unit for one signer service. Change the paths to yours.
+# The key file stays readable by its owner only; systemd hands a copy to the service (LoadCredential),
+# so the service itself runs as an unprivileged user and never sees the original.
+[Unit]
+Description=Nostra bridge signer service, key 0, on :4791
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+DynamicUser=yes
+StateDirectory=nostra-bridge-signer
+WorkingDirectory=/srv/nostra-bridge-signer/bridge/service
+ExecStart=/usr/bin/env node bin/signer.mjs /srv/nostra-bridge-signer/config/signer.json
+LoadCredential=signer-0.secret.json:/srv/nostra-signer-keys/signer-0.secret.json
+Restart=always
+RestartSec=10
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+MemoryMax=512M
+
+[Install]
+WantedBy=multi-user.target

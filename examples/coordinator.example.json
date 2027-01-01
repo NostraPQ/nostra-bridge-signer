@@ -1,0 +1,32 @@
+{
+  "rhRpc": "https://rpc.mainnet.chain.robinhood.com",
+  "chainId": 4663,
+  "confirmTag": "finalized",
+  "nostraApi": "http://127.0.0.1:4210/api",
+  "depth": 60,
+  "feeCoins": 20,
+  "minCoins": 50,
+  "maxCoins": 500000,
+  "pollMs": 15000,
+  "deploymentFile": "deployment.json",
+  "note": "The coordinator: asks the signer services for signatures and carries the batches. Its own keys (operator, payer, deposit seed) come from privateDir.",
+  "nostraPayAlso": ["https://explorer.nostra.sh/api"],
+  "batchMax": 16,
+  "host": "127.0.0.1",
+  "port": 4792,
+  "privateDir": "$CREDENTIALS_DIRECTORY",
+  "stateDir": "state",
+  "signers": [
+    { "index": 0, "url": "http://signer-a.example:4791" },
+    { "index": 1, "url": "http://127.0.0.1:4791" },
+    { "index": 2, "url": "http://signer-b.example:4791" },
+    { "index": 3, "url": "http://signer-c.example:4791" },
+    { "index": 4, "url": "http://signer-d.example:4791" },
+    { "index": 5, "url": "http://signer-b.example:4791" },
+    { "index": 6, "url": "http://signer-c.example:4791" },
+    { "index": 7, "url": "http://signer-d.example:4791" }
+  ],
+  "sweep": { "cap": 25000, "min": 1, "perRound": 1 },
+  "reserveRule": { "from": 7369, "pqSigners": "pq-signers.json", "maxBatch": 64 },
+  "trustedProxies": ["192.0.2.10"]
+}
