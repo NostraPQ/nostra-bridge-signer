@@ -1,0 +1,11 @@
+{
+  "name": "nostra-bridge-keys",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Makes and checks a Nostra bridge signer's key on its own machine (make-signer-key, import-signer-words, signer-addresses, check-signers).",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "bin": { "nostra-bridge": "bin/bridge.js" },
+  "scripts": { "test": "node --test --test-concurrency=1 \"test/*.test.js\"" }
+}
