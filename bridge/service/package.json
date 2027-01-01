@@ -1,0 +1,10 @@
+{
+  "name": "nostra-bridge-service",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The Nostra bridge's signer service (bin/signer.mjs) and coordinator (bin/run.mjs), with vault v2 on Robinhood Chain.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test --test-concurrency=1 \"test/*.test.js\"" }
+}
