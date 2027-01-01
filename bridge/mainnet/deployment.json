@@ -1,0 +1,25 @@
+{
+  "chainId": 4663,
+  "token": "0xe3a0Ab7b487d1C3f7c60A18DD14eeEAFD42F4F77",
+  "vault": "0x3f44b762c7aabcfbc766149102e111d9b61ca1fb",
+  "guardian": "0x911417c91a19617334838BA63eEeE56B12712A4d",
+  "fromBlock": 141043464,
+  "hold": 3600,
+  "genesis": "0xcb1732f5204bf3b933d01f6a96f822279ccd11bceceb9ca20cd7baae2af72967",
+  "nostraNetwork": "nostra-mainnet-1",
+  "nostraFromHeight": 5650,
+  "payer": "0xda4cbfd5a9371cc1ae204e1d1b837e9c71fcc540f9bc2bebcb3ff49e2b17ceda",
+  "payerNonceBase": 0,
+  "signers": [
+    "0xb694386F6387336de5906e1696212eD2f41b7c85",
+    "0x77F88B135f7E1B034cDAE5b8198e0E6729b8a987",
+    "0xf7D8Bd431Ab022C6E15bBea317f4C7B77E4eF350",
+    "0xa470513241EAdC9C20AFABd1BA0f073293afD2d4",
+    "0x073e1217cf58F85db336239Cdb5fEd05F6811E81",
+    "0x464E541252B9712933a3Bc90dEc070AC179Fa47F",
+    "0x143Acd77DD99876C0D08c0096240423e61cB2A2E",
+    "0x1Baa7C3023dD353e7f368911Bff7420105Dc7739"
+  ],
+  "deployTx": "0xb83d6eca080818e77a8525747b51389323f52dccfb80778cb0a5f2db47f4d849",
+  "at": "2026-12-18T10:07:50.883Z"
+}
