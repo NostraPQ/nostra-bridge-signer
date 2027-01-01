@@ -1,0 +1,25 @@
+{
+  "name": "nostra-bridge-signer",
+  "version": "1.0.0",
+  "description": "The Nostra bridge's signer service and coordinator: $NOSTRA on Robinhood Chain <-> NOSTRA on the Nostra mainnet, 6 of 8 signers.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Nostra",
+  "homepage": "https://bridge.nostra.sh/",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@noble/curves": "2.4.0",
+    "@noble/hashes": "2.4.0"
+  },
+  "scripts": {
+    "test": "npm run test:service && npm run test:keys",
+    "test:service": "cd bridge/service && node --test --test-concurrency=1 \"test/*.test.js\"",
+    "test:keys": "cd bridge/release-service && node --test --test-concurrency=1 \"test/*.test.js\"",
+    "signer": "node bridge/service/bin/signer.mjs",
+    "coordinator": "node bridge/service/bin/run.mjs",
+    "key": "node bridge/release-service/bin/bridge.js"
+  }
+}
